@@ -63,8 +63,7 @@ Sender domains follow a consistent pattern: `service.[4–6 random chars].cn`, s
 | File | Description |
 |------|-------------|
 | [`analysis.md`](./analysis.md) | Full analysis report (executive summary, methodology, all findings, MITRE mapping, recommendations) |
-| [`iocs.csv`](./iocs.csv) | Indicators of Compromise (IPs, domains, URLs) |
-| [`phishing-tracker.xlsx`](./phishing-tracker.xlsx) | Working Excel with pivot tables and analysis |
+| [`phishing-tracker.xlsx`](./phishing-tracker.xlsx) | Working Excel with pivot tables and analysis (Including Indicators of Compromise (IPs, domains, URLs)) ||
 | [`screenshots/`](./screenshots/) | Supporting visualizations |
 
 ---
